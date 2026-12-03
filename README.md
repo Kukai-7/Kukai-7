@@ -9,7 +9,7 @@ I'm doing an MSc in Data & Corporate Finance at Audencia, after an exchange seme
 ### Selected work
 
 **[Manufacturing Cost Analytics](https://github.com/Kukai-7/manufacturing-cost-analytics)**<br>
-Which products should be re-costed first when purchase prices rise? On synthetic data, three of twelve products carry half of the increase in material cost.<br>
+Which products should we re-cost first? In this synthetic case, three products account for half the increase in material costs.<br>
 [Executed notebook](https://github.com/Kukai-7/manufacturing-cost-analytics/blob/main/notebooks/cost_analytics.ipynb)
 
 **[Pharma Sales & P&L Dashboard](https://github.com/Kukai-7/pharma-sales-dashboard)**<br>
@@ -38,7 +38,7 @@ How do you rank data assets when every assumption can move? I score eight datase
 
 I studied history before finance, and the old records are where I learned to ask what a number was collected for.
 
-**[Ming Crisis Atlas](https://huggingface.co/datasets/Kukai-7/ming-crisis-atlas)**: 111,623 disaster events from local gazetteers, 1368 to 1644, mapped to 1,397 places. There is no simple El Niño signal, and I kept that negative result in the card. [Code](https://github.com/Kukai-7/ming-crisis-atlas)
+**[Ming Crisis Atlas](https://huggingface.co/datasets/Kukai-7/ming-crisis-atlas)**: I mapped more than 111,000 historical disaster records to test whether a climate pattern appeared in the data. The analysis found no simple El Niño signal, and I kept that negative result in the dataset card. [Code](https://github.com/Kukai-7/ming-crisis-atlas)
 
 <details>
 <summary><b>More economic history</b></summary>
