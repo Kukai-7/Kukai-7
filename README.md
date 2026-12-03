@@ -54,6 +54,7 @@ I studied history before finance, and the old records are where I learned to ask
 <details>
 <summary><b>More finance and analytics</b></summary>
 
+- **Blue Corporation**: a Power BI sales review I built end to end for a team of four, from group growth to regions and cities, then to three Board decisions; growth came from mix rather than volume, and the FY2019 budget sits $5.7M above the statistical baseline. [Report](https://github.com/Kukai-7/blue-corporation-atlas)
 - **Drivers of the Nikkei 225**: the yen and the S&P 500 explain about 64% of monthly moves; oil only matters after March 2026; the final factor model reaches an adjusted R² of 0.91. [Code](https://github.com/Kukai-7/nikkei-225-drivers)
 - **BoJ Tone Tracker**: a RoBERTa classifier reads 133 Bank of Japan statements since 2013 and sets the tone index against the Nikkei 225, in the browser. [Demo](https://huggingface.co/spaces/Kukai-7/boj-tone-tracker) · [Code](https://github.com/Kukai-7/boj-tone-tracker)
 
