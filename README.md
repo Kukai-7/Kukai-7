@@ -8,16 +8,16 @@ I'm doing an MSc in Data & Corporate Finance at Audencia, after an exchange seme
 
 ### Selected work
 
-**[Manufacturing Cost Analytics](https://github.com/Kukai-7/manufacturing-cost-analytics)**
-Which products should be re-costed first when purchase prices rise? On synthetic data, three of twelve products carry half of the increase in material cost.
+**[Manufacturing Cost Analytics](https://github.com/Kukai-7/manufacturing-cost-analytics)**<br>
+Which products should be re-costed first when purchase prices rise? On synthetic data, three of twelve products carry half of the increase in material cost.<br>
 [Executed notebook](https://github.com/Kukai-7/manufacturing-cost-analytics/blob/main/notebooks/cost_analytics.ipynb)
 
-**[Pharma Sales & P&L Dashboard](https://github.com/Kukai-7/pharma-sales-dashboard)**
-Where is the margin made, by product and by region? A three-page Power BI report that opens on an Executive P&L with a waterfall, then breaks margin down by product and by region.
+**[Pharma Sales & P&L Dashboard](https://github.com/Kukai-7/pharma-sales-dashboard)**<br>
+Where is the margin made, by product and by region? A three-page Power BI report that opens on an Executive P&L with a waterfall, then breaks margin down by product and by region.<br>
 [Power BI file (.pbix)](https://github.com/Kukai-7/pharma-sales-dashboard/blob/main/Pharma%20-%20Visual%20Data.pbix)
 
-**[Industrial Data Valuation](https://github.com/Kukai-7/industrial-data-valuation)**
-How do you rank data assets when every assumption can move? I score eight datasets on 17 criteria and value them three ways (cost, market, income); the figures are hypothetical and the output is a relative ranking, not a price.
+**[Industrial Data Valuation](https://github.com/Kukai-7/industrial-data-valuation)**<br>
+How do you rank data assets when every assumption can move? I score eight datasets on 17 criteria and value them three ways (cost, market, income); the figures are hypothetical and the output is a relative ranking, not a price.<br>
 [Live demo](https://huggingface.co/spaces/Kukai-7/industrial-data-valuation-demo)
 
 ---
