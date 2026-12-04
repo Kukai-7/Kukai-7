@@ -1,10 +1,10 @@
-### Hi, I'm Elisée
+<img src="assets/banner.png" alt="Elisée Toe: corporate finance, cost control, business analytics" width="100%">
 
 I'm doing an MSc in Data & Corporate Finance at Audencia, after an exchange semester in finance at Shenzhen University. At Easy Factory, a manufacturer in China, I built standard cost models and automated bill-of-materials updates in Excel with Python; I came to finance through history, and I still read a ledger as a record of decisions.
 
 [LinkedIn](https://www.linkedin.com/in/elis%C3%A9e-t-2150892a2/) · [Hugging Face](https://huggingface.co/Kukai-7)
 
----
+<img src="assets/divider.png" alt="" width="100%">
 
 ### Selected work
 
@@ -20,7 +20,7 @@ Where is the margin made, by product and by region? A three-page Power BI report
 How do you rank data assets when every assumption can move? I score eight datasets on 17 criteria and value them three ways (cost, market, income); the figures are hypothetical and the output is a relative ranking, not a price.<br>
 [Live demo](https://huggingface.co/spaces/Kukai-7/industrial-data-valuation-demo)
 
----
+<img src="assets/divider.png" alt="" width="100%">
 
 ### Experience
 
@@ -32,7 +32,7 @@ How do you rank data assets when every assumption can move? I score eight datase
 
 **Education.** Audencia: Grande École Programme, now MSc Data & Corporate Finance. Shenzhen University × SAFTI: exchange semester in the Master in Finance, fall 2025.
 
----
+<img src="assets/divider.png" alt="" width="100%">
 
 ### History in data
 
@@ -54,6 +54,7 @@ I studied history before finance, and the old records are where I learned to ask
 <details>
 <summary><b>More finance and analytics</b></summary>
 
+- **Nikkei: Up or Down?**: can a model call the Nikkei next month? Not its direction (AUC 0.50), but its volatility (AUC 0.81 on six unseen years, with one input); used to time portfolio insurance, it saves about €1.1m a year on €10m against insuring every month. [Notebook](https://github.com/Kukai-7/nikkei-up-or-down)
 - **Blue Corporation**: a Power BI sales review I built end to end for a team of four, from group growth to regions and cities, then to three Board decisions; growth came from mix rather than volume, and the FY2019 budget sits $5.7M above the statistical baseline. [Report](https://github.com/Kukai-7/blue-corporation-atlas)
 - **Drivers of the Nikkei 225**: the yen and the S&P 500 explain about 64% of monthly moves; oil only matters after March 2026; the final factor model reaches an adjusted R² of 0.91. [Code](https://github.com/Kukai-7/nikkei-225-drivers)
 - **BoJ Tone Tracker**: a RoBERTa classifier reads 133 Bank of Japan statements since 2013 and sets the tone index against the Nikkei 225, in the browser. [Demo](https://huggingface.co/spaces/Kukai-7/boj-tone-tracker) · [Code](https://github.com/Kukai-7/boj-tone-tracker)
@@ -77,7 +78,7 @@ I studied history before finance, and the old records are where I learned to ask
 
 </details>
 
----
+<img src="assets/divider.png" alt="" width="100%">
 
 **Tools:** Python (pandas, statsmodels), Excel and VBA, Power BI and DAX, SQL, R, Bloomberg Terminal, Git
 
