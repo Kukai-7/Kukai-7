@@ -1,10 +1,10 @@
-<img src="assets/banner.png" alt="E.T., Elisée Toe: corporate finance, cost control, business analytics" width="100%">
+<img src="assets/banner.png?v=et2" alt="E.T., Elisée Toe: corporate finance, cost control, business analytics" width="100%">
 
 I'm doing an MSc in Data & Corporate Finance, Audencia x Shenzhen U. At Easy Factory, a manufacturer in China, I built standard cost models and automated bill-of-materials updates in Excel with Python; I came to finance through history, and I still read a ledger as a record of decisions.
 
 [LinkedIn](https://www.linkedin.com/in/elis%C3%A9e-t-2150892a2/) · [Hugging Face](https://huggingface.co/Kukai-7)
 
-<img src="assets/divider.png" alt="" width="100%">
+<img src="assets/divider.png?v=et2" alt="" width="100%">
 
 ### Selected work
 
@@ -20,7 +20,7 @@ Where is the margin made, by product and by region? A three-page Power BI report
 How do you rank data assets when every assumption can move? I score eight datasets on 17 criteria and value them three ways (cost, market, income); the figures are hypothetical and the output is a relative ranking, not a price.<br>
 [Live demo](https://huggingface.co/spaces/Kukai-7/industrial-data-valuation-demo)
 
-<img src="assets/divider.png" alt="" width="100%">
+<img src="assets/divider.png?v=et2" alt="" width="100%">
 
 ### Experience
 
@@ -32,7 +32,7 @@ How do you rank data assets when every assumption can move? I score eight datase
 
 **Education.** Audencia x Shenzhen U: Grande École Programme, now MSc Data & Corporate Finance.
 
-<img src="assets/divider.png" alt="" width="100%">
+<img src="assets/divider.png?v=et2" alt="" width="100%">
 
 ### History in data
 
@@ -78,7 +78,7 @@ I studied history before finance, and the old records are where I learned to ask
 
 </details>
 
-<img src="assets/divider.png" alt="" width="100%">
+<img src="assets/divider.png?v=et2" alt="" width="100%">
 
 **Tools:** Python (pandas, statsmodels), Excel and VBA, Power BI and DAX, SQL, R, Bloomberg Terminal, Git
 
