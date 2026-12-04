@@ -1,6 +1,6 @@
-<img src="assets/banner.png" alt="Elisée Toe: corporate finance, cost control, business analytics" width="100%">
+<img src="assets/banner.png" alt="E.T., Elisée Toe: corporate finance, cost control, business analytics" width="100%">
 
-I'm doing an MSc in Data & Corporate Finance at Audencia, after an exchange semester in finance at Shenzhen University. At Easy Factory, a manufacturer in China, I built standard cost models and automated bill-of-materials updates in Excel with Python; I came to finance through history, and I still read a ledger as a record of decisions.
+I'm doing an MSc in Data & Corporate Finance, Audencia x Shenzhen U. At Easy Factory, a manufacturer in China, I built standard cost models and automated bill-of-materials updates in Excel with Python; I came to finance through history, and I still read a ledger as a record of decisions.
 
 [LinkedIn](https://www.linkedin.com/in/elis%C3%A9e-t-2150892a2/) · [Hugging Face](https://huggingface.co/Kukai-7)
 
@@ -30,7 +30,7 @@ How do you rank data assets when every assumption can move? I score eight datase
 - **E-Ran Technology**, Overseas Sales & Sourcing Intern · Shenzhen · July 2024 to Jan 2025
 - **EOS France**, Credit & Collection Analyst on the ENGIE portfolio · Mar to June 2024
 
-**Education.** Audencia: Grande École Programme, now MSc Data & Corporate Finance. Shenzhen University × SAFTI: exchange semester in the Master in Finance, fall 2025.
+**Education.** Audencia x Shenzhen U: Grande École Programme, now MSc Data & Corporate Finance.
 
 <img src="assets/divider.png" alt="" width="100%">
 
